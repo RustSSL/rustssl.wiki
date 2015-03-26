@@ -6,6 +6,7 @@ This is a list of references used in the implementation of this library.
 
 ## OpenSSL
 
+* [OpenSSL Docs](https://www.openssl.org/docs/)
 * [Quickly using OpenSSL in C](http://savetheions.com/2010/01/16/quickly-using-openssl-in-c/)
 
 ## FFI
